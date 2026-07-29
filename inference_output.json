@@ -1,0 +1,64 @@
+[
+  {
+    "index": 11,
+    "probability": 0.1462,
+    "top_5_features": [
+      {
+        "feature": "acct_age_days",
+        "shap_value": -1.868,
+        "feature_value": 638
+      },
+      {
+        "feature": "amount_to_avg_ratio",
+        "shap_value": 1.3637,
+        "feature_value": 5.0538
+      },
+      {
+        "feature": "avg_amount_30d",
+        "shap_value": -1.3074,
+        "feature_value": 43.88
+      },
+      {
+        "feature": "cvv_retry_count",
+        "shap_value": -1.0728,
+        "feature_value": 0
+      },
+      {
+        "feature": "txns_last_24h",
+        "shap_value": -0.9995,
+        "feature_value": 1
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "probability": 0.1061,
+    "top_5_features": [
+      {
+        "feature": "acct_age_days",
+        "shap_value": -1.604,
+        "feature_value": 390
+      },
+      {
+        "feature": "geo_distance_km",
+        "shap_value": -1.1605,
+        "feature_value": 3.1
+      },
+      {
+        "feature": "cvv_retry_count",
+        "shap_value": -1.1403,
+        "feature_value": 0
+      },
+      {
+        "feature": "merchant_risk_score",
+        "shap_value": 1.0769,
+        "feature_value": 58.2
+      },
+      {
+        "feature": "avg_amount_30d",
+        "shap_value": -0.9571,
+        "feature_value": 103.45
+      }
+    ]
+  }
+]

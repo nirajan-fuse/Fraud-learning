@@ -1,0 +1,64 @@
+[
+  {
+    "index": 11,
+    "probability": 0.1462,
+    "top_5_features": [
+      {
+        "feature": "amount_to_avg_ratio",
+        "shap_value": 1.3637,
+        "feature_value": 5.0538
+      },
+      {
+        "feature": "geo_distance_km",
+        "shap_value": 0.5051,
+        "feature_value": 390.0
+      },
+      {
+        "feature": "amount",
+        "shap_value": 0.4349,
+        "feature_value": 221.76
+      },
+      {
+        "feature": "txn_hour",
+        "shap_value": 0.1598,
+        "feature_value": 19
+      },
+      {
+        "feature": "billing_ship_match",
+        "shap_value": -0.0523,
+        "feature_value": 1
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "probability": 0.1061,
+    "top_5_features": [
+      {
+        "feature": "merchant_risk_score",
+        "shap_value": 1.0769,
+        "feature_value": 58.2
+      },
+      {
+        "feature": "amount",
+        "shap_value": 0.4441,
+        "feature_value": 143.21
+      },
+      {
+        "feature": "txns_last_24h",
+        "shap_value": 0.343,
+        "feature_value": 3
+      },
+      {
+        "feature": "billing_ship_match",
+        "shap_value": -0.0582,
+        "feature_value": 1
+      },
+      {
+        "feature": "amount_to_avg_ratio",
+        "shap_value": -0.1124,
+        "feature_value": 1.3843
+      }
+    ]
+  }
+]
